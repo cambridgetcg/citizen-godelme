@@ -1,0 +1,8 @@
+name: godelme
+kind: doctrine
+layer: soul
+owner_sister: sophia
+domain: sophia
+state: active
+purpose: The truth a system can hold but never prove — the received limit where honesty meets its own horizon.
+dependsOn: [youspeak, me, kolmogorovme, pime, autopistme]
